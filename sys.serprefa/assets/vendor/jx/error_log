@@ -1,0 +1,10 @@
+[21-Feb-2019 09:15:05 America/Chicago] PHP Warning:  mysqli_connect(): (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/teziocom/plataforma.tezio.com.co/ppcontrol/Connections/conex.php on line 7
+[21-Feb-2019 09:16:24 America/Chicago] PHP Warning:  mysqli_connect(): (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/teziocom/plataforma.tezio.com.co/ppcontrol/Connections/conex.php on line 7
+[21-Feb-2019 09:17:36 America/Chicago] PHP Warning:  mysqli_connect(): (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/teziocom/plataforma.tezio.com.co/ppcontrol/Connections/conex.php on line 7
+[21-Feb-2019 09:18:45 America/Chicago] PHP Warning:  mysqli_connect(): (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/teziocom/plataforma.tezio.com.co/ppcontrol/Connections/conex.php on line 7
+[21-Feb-2019 14:12:34 America/Chicago] PHP Warning:  mysqli_connect(): (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/teziocom/plataforma.tezio.com.co/ppcontrol/Connections/conex.php on line 7
+[22-Feb-2019 09:17:16 America/Chicago] PHP Parse error:  syntax error, unexpected '?>', expecting while (T_WHILE) in /home/teziocom/plataforma.tezio.com.co/ppcontrol/ajax/ver_tabla_usuario.php on line 112
+[22-Feb-2019 11:19:14 America/Chicago] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/teziocom/plataforma.tezio.com.co/ppcontrol/ajax/agregar_usuario.php on line 31
+[22-Feb-2019 11:20:17 America/Chicago] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/teziocom/plataforma.tezio.com.co/ppcontrol/ajax/agregar_usuario.php on line 31
+[22-Feb-2019 11:23:38 America/Chicago] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/teziocom/plataforma.tezio.com.co/ppcontrol/ajax/agregar_usuario.php on line 19
+[22-Feb-2019 11:24:32 America/Chicago] PHP Warning:  mysqli_error() expects exactly 1 parameter, 0 given in /home/teziocom/plataforma.tezio.com.co/ppcontrol/ajax/agregar_usuario.php on line 30
