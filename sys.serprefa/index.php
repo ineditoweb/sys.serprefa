@@ -20,7 +20,7 @@ session_start();
     <head>
         <meta name="robots" content="noindex">
         <meta charset="utf-8" />
-        <title>Serprefa Aragua, c.a. | Sistema Control Funerario</title>
+        <title>LAURA</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta content="Serprefa Aragua, c.a. | Sistema Control Funerario" name="description" />
         <meta content="IneditoWeb" name="author" />
